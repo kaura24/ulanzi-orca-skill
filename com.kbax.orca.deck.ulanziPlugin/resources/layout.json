@@ -1,0 +1,68 @@
+{
+  "inputs": 13,
+  "keyImagePixels": [
+    144,
+    144
+  ],
+  "displayPreviewPixels": [
+    458,
+    196
+  ],
+  "rows": [
+    [
+      "codex",
+      "claude",
+      "deepseek",
+      "hydrogen",
+      "mimo"
+    ],
+    [
+      "team",
+      "pending",
+      "running",
+      "finished",
+      "overview"
+    ],
+    [
+      "previous",
+      "next",
+      "refresh"
+    ]
+  ],
+  "statusDisplay": {
+    "slot": "3_2",
+    "size": [
+      458,
+      196
+    ],
+    "content": [
+      "오르카 개발팀",
+      "HH:MM",
+      "YYYY-MM-DD"
+    ],
+    "touch": "Studio profile selector"
+  },
+  "agentKey": {
+    "normalAction": "패널 열기",
+    "approvalAction": "패널 열기",
+    "frames": [
+      "idle",
+      "working",
+      "needs-input",
+      "approval-on",
+      "approval-off",
+      "done",
+      "offline"
+    ]
+  },
+  "controls": {
+    "team": "Codex 확인",
+    "pending": "Claude 확인",
+    "running": "DeepSeek 확인",
+    "finished": "Hydrogen 확인",
+    "overview": "MiMo 확인",
+    "previous": "HQ",
+    "next": "Return (Studio system hotkey)",
+    "refresh": "조율자 마이크"
+  }
+}

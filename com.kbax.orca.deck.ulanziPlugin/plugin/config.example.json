@@ -1,0 +1,12 @@
+{
+  "orcaPath": "/Applications/Orca.app/Contents/Resources/bin/orca",
+  "worktree": "",
+  "runId": "",
+  "teamTabId": "",
+  "coordinatorHandle": "",
+  "approvalMode": "auto",
+  "approvalDbPath": "~/Library/Application Support/orca/profiles/local-default/profile-state.db",
+  "sqlitePath": "/usr/bin/sqlite3",
+  "pollMs": 3000,
+  "blinkMs": 500
+}

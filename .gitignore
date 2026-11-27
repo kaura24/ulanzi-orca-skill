@@ -1,0 +1,4 @@
+.DS_Store
+**/plugin/config.json
+node_modules/
+clock-preview.png

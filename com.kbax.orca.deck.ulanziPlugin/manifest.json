@@ -1,0 +1,248 @@
+{
+  "UUID": "com.kbax.orca.deck",
+  "Name": "KB AX Orca Deck",
+  "Description": "Five Orca team panels, approval-aware agent keys and eight control keys on the Ulanzi D200.",
+  "Overview": "Control the KB AX Orca development team from the Ulanzi D200: jump to each agent panel, cycle pending/running/finished work, approve requests only when Orca allows coordinators to approve, and refresh state from the deck.",
+  "Author": "KB AX",
+  "Version": "0.4.0",
+  "Icon": "resources/control-keys/overview.png",
+  "Category": "KB AX",
+  "CategoryIcon": "resources/control-keys/overview.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "PrivateAPI": true,
+  "SupportedInMultiActions": false,
+  "Actions": [
+    {
+      "Name": "KB AX Live Status",
+      "UUID": "com.kbax.orca.deck.statuswide",
+      "Icon": "resources/wide-status/unavailable.png",
+      "States": [
+        {
+          "Image": "resources/wide-status/unavailable.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Codex",
+      "Tooltip": "Always open the Codex panel, even while a request is waiting. Approve from the matching confirmation key.",
+      "Icon": "resources/agent-keys/codex-idle.png",
+      "UUID": "com.kbax.orca.deck.codex",
+      "States": [
+        {
+          "Name": "Codex",
+          "Image": "resources/agent-keys/codex-idle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Claude",
+      "Tooltip": "Always open the Claude panel, even while a request is waiting. Approve from the matching confirmation key.",
+      "Icon": "resources/agent-keys/claude-idle.png",
+      "UUID": "com.kbax.orca.deck.claude",
+      "States": [
+        {
+          "Name": "Claude",
+          "Image": "resources/agent-keys/claude-idle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "DeepSeek",
+      "Tooltip": "Always open the DeepSeek panel, even while a request is waiting. Approve from the matching confirmation key.",
+      "Icon": "resources/agent-keys/deepseek-idle.png",
+      "UUID": "com.kbax.orca.deck.deepseek",
+      "States": [
+        {
+          "Name": "DeepSeek",
+          "Image": "resources/agent-keys/deepseek-idle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Hydrogen",
+      "Tooltip": "Always open the Hydrogen panel, even while a request is waiting. Approve from the matching confirmation key.",
+      "Icon": "resources/agent-keys/hydrogen-idle.png",
+      "UUID": "com.kbax.orca.deck.hydrogen",
+      "States": [
+        {
+          "Name": "Hydrogen",
+          "Image": "resources/agent-keys/hydrogen-idle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "MiMo",
+      "Tooltip": "Always open the MiMo panel, even while a request is waiting. Approve from the matching confirmation key.",
+      "Icon": "resources/agent-keys/mimo-idle.png",
+      "UUID": "com.kbax.orca.deck.mimo",
+      "States": [
+        {
+          "Name": "MiMo",
+          "Image": "resources/agent-keys/mimo-idle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Codex Status",
+      "Tooltip": "Shows Codex status as text. A live official request approves by its approval ID; a manual request focuses the terminal and sends one Return. Normal status keys do nothing.",
+      "Icon": "resources/control-keys/team.png",
+      "UUID": "com.kbax.orca.deck.team",
+      "States": [
+        {
+          "Name": "Team",
+          "Image": "resources/control-keys/team.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Claude Status",
+      "Tooltip": "Shows Claude status as text. A live official request approves by its approval ID; a manual request focuses the terminal and sends one Return. Normal status keys do nothing.",
+      "Icon": "resources/control-keys/pending.png",
+      "UUID": "com.kbax.orca.deck.pending",
+      "States": [
+        {
+          "Name": "Pending",
+          "Image": "resources/control-keys/pending.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "DeepSeek Status",
+      "Tooltip": "Shows DeepSeek status as text. A live official request approves by its approval ID; a manual request focuses the terminal and sends one Return. Normal status keys do nothing.",
+      "Icon": "resources/control-keys/running.png",
+      "UUID": "com.kbax.orca.deck.running",
+      "States": [
+        {
+          "Name": "Running",
+          "Image": "resources/control-keys/running.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Hydrogen Status",
+      "Tooltip": "Shows Hydrogen status as text. A live official request approves by its approval ID; a manual request focuses the terminal and sends one Return. Normal status keys do nothing.",
+      "Icon": "resources/control-keys/finished.png",
+      "UUID": "com.kbax.orca.deck.finished",
+      "States": [
+        {
+          "Name": "Finished",
+          "Image": "resources/control-keys/finished.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "MiMo Status",
+      "Tooltip": "Shows MiMo status as text. A live official request approves by its approval ID; a manual request focuses the terminal and sends one Return. Normal status keys do nothing.",
+      "Icon": "resources/control-keys/overview.png",
+      "UUID": "com.kbax.orca.deck.overview",
+      "States": [
+        {
+          "Name": "Overview",
+          "Image": "resources/control-keys/overview.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "HQ · 조율자",
+      "Tooltip": "조율자 채팅 열기",
+      "Icon": "resources/control-keys/previous.png",
+      "UUID": "com.kbax.orca.deck.previous",
+      "States": [
+        {
+          "Name": "Previous",
+          "Image": "resources/control-keys/previous.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Next Panel",
+      "Tooltip": "Move to the next live panel.",
+      "Icon": "resources/control-keys/next.png",
+      "UUID": "com.kbax.orca.deck.next",
+      "States": [
+        {
+          "Name": "Next",
+          "Image": "resources/control-keys/next.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    },
+    {
+      "Name": "Dictation",
+      "Tooltip": "Focus the Orca coordinator chat and toggle its microphone dictation. Stops without typing or submitting if the chat or mic button cannot be verified.",
+      "Icon": "resources/control-keys/dictation.png",
+      "UUID": "com.kbax.orca.deck.refresh",
+      "States": [
+        {
+          "Name": "Dictation",
+          "Image": "resources/control-keys/dictation.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.0.11"
+  }
+}

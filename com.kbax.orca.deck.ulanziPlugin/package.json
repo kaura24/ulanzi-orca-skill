@@ -1,0 +1,12 @@
+{
+  "name": "kbax-orca-deck",
+  "version": "0.4.0",
+  "description": "Ulanzi D200 13-key Orca deck: panel keys plus per-agent confirmation keys.",
+  "private": true,
+  "commonjs": true,
+  "main": "plugin/app.js",
+  "scripts": {
+    "start": "node plugin/app.js 127.0.0.1 3906 en",
+    "smoke": "node test/runtime.smoke.cjs && node test/dictation.smoke.cjs && node test/protocol.smoke.cjs"
+  }
+}
