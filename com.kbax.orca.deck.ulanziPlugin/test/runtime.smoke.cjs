@@ -72,7 +72,7 @@ function makeOrca({ snap = snapshot(), queue = null, openPanelResult = null } = 
     },
     async openPanel(handle) {
       calls.openPanel.push(handle);
-      return openPanelResult || { ok: true, handle };
+      return openPanelResult || { ok: true, handle, navigated: true };
     },
     async approve(input) {
       calls.approve.push({ ...input });
@@ -540,11 +540,27 @@ async function main() {
   await testTextStatusAndInert();
   await testOfficialApproval();
   await testManualReturn();
+  for (const receipt of [{}, { ok: true, handle: 'other', navigated: true }, { ok: true, handle: 'term_claude' }]) {
+    const { app, transport } = await bootApp({
+      snap: snapshot({ canApprove: false }),
+      openPanelResult: receipt,
+    });
+    await press(transport, 'pending');
+    assert.deepEqual(app.sentReturns, []);
+    app.stop();
+  }
   await testManualFocusFailure();
   await testManualRequestChangedBeforePress();
   await testManualRequestChangedAfterFocus();
   await testManualAlreadySentAndNoSender();
   await testManualConcurrentPresses();
+  for (const since of [null, '', false, 0, -1, 1.5, Number.MAX_SAFE_INTEGER + 1]) {
+    const { app, transport, orca } = await bootApp({ snap: waitSnapshot(since) });
+    await press(transport, 'team');
+    assert.deepEqual(orca.calls.openPanel, []);
+    assert.deepEqual(app.sentReturns, []);
+    app.stop();
+  }
   await testWaitRegression();
   await testStatuswidePreserved();
   await testReturnSenderArgs();

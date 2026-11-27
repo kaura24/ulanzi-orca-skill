@@ -109,7 +109,11 @@ function createRuntime({
   async function openHandle(handle) {
     try {
       const result = await orca.openPanel(handle);
-      return result || { ok: true, handle };
+      if (result?.ok === false) return result;
+      if (result?.ok !== true || result.handle !== handle || result.navigated !== true) {
+        return { ok: false, code: 'focus-not-confirmed', handle };
+      }
+      return result;
     } catch (error) {
       return { ok: false, code: 'command-failed', handle, error };
     }

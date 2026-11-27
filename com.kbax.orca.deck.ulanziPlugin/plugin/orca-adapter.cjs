@@ -190,8 +190,8 @@ function statusFromAgent(agent) {
 function normalizeWait(wait, handle) {
   if (!wait || typeof wait !== 'object') return null;
   if (typeof wait.source !== 'string' || !wait.source) return null;
-  const since = Number(wait.since);
-  if (!Number.isFinite(since)) return null;
+  const since = wait.since;
+  if (!Number.isSafeInteger(since) || since <= 0) return null;
   return {
     source: wait.source,
     reason: typeof wait.reason === 'string' ? wait.reason : undefined,

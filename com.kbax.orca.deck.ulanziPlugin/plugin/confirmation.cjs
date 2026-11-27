@@ -97,7 +97,7 @@ function currentRequestFor(snapshot, agentKey, at = Date.now()) {
     };
   }
   // No approval record: a current terminal wait is still a manual request.
-  if (panel.wait && typeof panel.wait === 'object' && panel.wait.source && Number.isFinite(Number(panel.wait.since))) {
+  if (panel.wait && typeof panel.wait === 'object' && panel.wait.source && Number.isSafeInteger(panel.wait.since) && panel.wait.since > 0) {
     return {
       panel,
       request: {
@@ -105,7 +105,7 @@ function currentRequestFor(snapshot, agentKey, at = Date.now()) {
         handle: panel.handle,
         source: panel.wait.source,
         reason: panel.wait.reason,
-        since: Number(panel.wait.since),
+        since: panel.wait.since,
       },
       approvable: false,
     };
