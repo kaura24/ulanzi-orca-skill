@@ -1,5 +1,7 @@
 # Ulanzi Orca Skill
 
+[English](README.en.md) · [한국어](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 Ulanzi D200을 Orca 개발팀의 물리 콘솔로 쓰는 macOS용 Codex 스킬입니다. 누를 수 있는 키 13개로 에이전트 패널을 열고, 확인 요청에 응답하고, 조율자에게 받아쓰기를 시작할 수 있습니다. 오른쪽 아래 넓은 LCD에는 팀 이름과 서울 시각·날짜가 표시됩니다.
 
 ![D200 키패드 전체 배치. 위에는 다섯 에이전트, 가운데에는 상태와 승인 키, 아래에는 HQ·Return·마이크와 시계 LCD가 있습니다.](docs/d200-panel.png)
