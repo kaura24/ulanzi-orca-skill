@@ -81,9 +81,3 @@ node test/runtime.smoke.cjs && node test/dictation.smoke.cjs && node test/protoc
 키가 물음표라면 플러그인의 설치 경로와 프리셋을 확인하고 Studio를 재시작합니다. 키를 눌러도 반응이 없으면 macOS 임시 디렉터리의 `kbax-deck-input-<PID>.json`에서 새 프로세스의 `add`, `setactive`, `run`과 해당 슬롯을 확인합니다. 입력은 들어오는데 패널이 다르면 설정의 팀 탭과 Run을 확인합니다. 둘째 줄이 빈칸이면 `resources/confirm-keys/status-*.png` 일곱 파일과 새 렌더러가 같은 설치본에 있는지 확인합니다. 복구하려면 기존 프로필을 선택하고 Studio를 종료한 뒤 백업에서 필요한 항목을 복원합니다.
 
 키 그림, 시계, 원형 메뉴 아이콘을 바꾸는 절차는 [디자인 가이드](docs/design.md)에 있습니다.
-
-## 평가 결과
-
-NVIDIA SkillEvaluator 1.0.1의 정적 품질 점수는 79.5점에서 100점으로 올랐습니다. 승인 키는 대기 시작 시각이 잘못됐거나 대상 터미널로 이동했다는 응답이 불명확하면 Return을 보내지 않습니다. 이 조건은 런타임 회귀 테스트에 포함돼 있습니다.
-
-Tier 1 정적 검사에서는 적용 대상 10개 중 9개가 통과했습니다. SkillSpector가 참조된 테스트 세 파일의 동적 동작을 완전히 분석할 수 없어 보안 검사가 실패했습니다. 실제 에이전트를 사용한 A/B 평가는 아직 수행하지 않았습니다.

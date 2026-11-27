@@ -82,7 +82,3 @@ node test/runtime.smoke.cjs && node test/dictation.smoke.cjs && node test/protoc
 按键显示问号时，检查插件安装路径和所选预设，再重启 Studio。如果按键没有反应，在 macOS 临时目录中找到新进程的 `kbax-deck-input-<PID>.json`，检查对应槽位的 `add`、`setactive` 和 `run` 事件。如果打开了错误面板，核对团队标签页与 Run。中排空白时，确认新版渲染器与全部七个 `resources/confirm-keys/status-*.png` 文件位于同一安装目录。需要恢复时，先选回原预设，退出 Studio，再从备份中恢复所需项目。
 
 有关按键图案、时钟和环形菜单图标的修改方法，请参阅[设计指南（韩语）](docs/design.md)。
-
-## 评估结果
-
-NVIDIA SkillEvaluator 1.0.1 静态质量评分从 79.5 提升到 100。回归测试验证了两种情况下都不会发送回车：等待开始时间无效，以及无法确认目标终端已获得焦点。Tier 1 的 10 项适用检查中有 9 项通过。由于 SkillSpector 无法完整分析三个被引用测试文件的动态行为，安全检查未通过。尚未进行真实智能体 A/B 评估。

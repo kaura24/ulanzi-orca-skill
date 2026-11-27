@@ -82,7 +82,3 @@ node test/runtime.smoke.cjs && node test/dictation.smoke.cjs && node test/protoc
 If a key shows a question mark, check the plugin path and preset, then restart Studio. For an unresponsive key, find the new process’s `kbax-deck-input-<PID>.json` in the macOS temporary directory. Check the slot’s `add`, `setactive`, and `run` events. If the wrong panel opens, check the configured tab and Run. For a blank second row, verify that the installed renderer and all seven `resources/confirm-keys/status-*.png` files are present together. To roll back, select the previous profile, quit Studio, and restore the required items from backup.
 
 See the [design guide (Korean)](docs/design.md) for key artwork, the clock, and radial menu icons.
-
-## Evaluation
-
-NVIDIA SkillEvaluator 1.0.1 static quality improved from 79.5 to 100. Runtime regression tests verify that an invalid wait timestamp or ambiguous terminal focus prevents Return. Nine of ten applicable Tier 1 checks passed. The security check failed because SkillSpector could not fully analyze dynamic behavior in three referenced tests. Live-agent A/B evaluation remains untested.
